@@ -1,0 +1,5 @@
+{
+  "name": " AI Content Refiner & SEO Optimizer",
+  "description": "An automated workflow that fetches your latest Laravel articles, researches top-ranking competitors on Google, and uses Gemini AI to rewrite content for better formatting and SEO while citing sources.",
+  "requestFramePermissions": []
+}
